@@ -1,8 +1,8 @@
 {
  "excluded": [],
- "factors_through": "2026-08",
+ "factors_through": "2026-09",
  "funds": 33,
- "generated_at": "2026-09-28",
+ "generated_at": "2026-11-05",
  "headline_model": "carhart",
  "min_months": 36,
  "robustness_model": "ff5mom",
@@ -13,7 +13,7 @@
   "prices": "Yahoo Finance adjusted closes"
  },
  "stale": [],
- "through": "2026-08",
+ "through": "2026-09",
  "versions": {
   "sandwich": "0.2.0",
   "unbundle": "0.1.0"
