@@ -2,7 +2,7 @@
  "excluded": [],
  "factors_through": "2026-09",
  "funds": 33,
- "generated_at": "2026-11-05",
+ "generated_at": "2026-11-20",
  "headline_model": "carhart",
  "min_months": 36,
  "robustness_model": "ff5mom",
