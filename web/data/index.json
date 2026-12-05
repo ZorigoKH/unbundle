@@ -243,7 +243,7 @@
    "name": "Sequoia Fund",
    "r2": 0.875506,
    "short_history": false,
-   "stale": false,
+   "stale": true,
    "ticker": "SEQUX",
    "verdict_short": "no detectable alpha",
    "window": {

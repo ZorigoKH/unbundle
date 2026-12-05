@@ -3507,7 +3507,7 @@
  },
  "schema_version": 1,
  "short_history": false,
- "stale": false,
+ "stale": true,
  "ticker": "SEQUX",
  "verdict": "SEQUX's alpha after fees, −1.8% a year, is statistically indistinguishable from zero (t = −0.83) over 10.0 years; 117% of its return was factor exposure an index fund sells for a few basis points.",
  "verdict_short": "no detectable alpha",
