@@ -1,8 +1,8 @@
 {
  "excluded": [],
- "factors_through": "2026-09",
+ "factors_through": "2026-10",
  "funds": 33,
- "generated_at": "2026-12-05",
+ "generated_at": "2026-12-20",
  "headline_model": "carhart",
  "min_months": 36,
  "robustness_model": "ff5mom",
@@ -15,7 +15,7 @@
  "stale": [
   "SEQUX"
  ],
- "through": "2026-09",
+ "through": "2026-10",
  "versions": {
   "sandwich": "0.2.0",
   "unbundle": "0.1.0"
